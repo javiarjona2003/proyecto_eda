@@ -1,0 +1,87 @@
+# Proyecto 03 · Gestión de esperas en un parque natural
+
+## 1. Descripción del proyecto
+
+Este proyecto tiene como objetivo analizar la duración de las erupciones y los tiempos de espera de un parque natural mediante técnicas de análisis exploratorio de datos (EDA).
+
+La pregunta principal que guía el proyecto es:
+
+**¿Un único tiempo habitual resume bien las esperas observadas o se pierde información relevante?**
+
+## 2. Objetivos
+
+- Conocer la estructura y las características del conjunto de datos.
+- Comprobar la calidad de los datos y detectar posibles valores ausentes.
+- Identificar las escalas de medida de las variables.
+- Analizar las medidas de tendencia central.
+- Estudiar la dispersión y detectar posibles valores atípicos.
+- Representar gráficamente las distribuciones.
+- Obtener conclusiones útiles para la gestión de las esperas.
+
+## 3. Conjunto de datos
+
+Se ha utilizado el conjunto de datos `faithful`, con un total de **272 observaciones** y dos variables:
+
+| Variable | Descripción |
+|---|---|
+| `eruptions` | Duración de las erupciones en minutos. |
+| `waiting` | Tiempo de espera hasta la siguiente erupción, en minutos. |
+
+No se han encontrado valores nulos en ninguna de las dos variables.
+
+## 4. Herramientas utilizadas
+
+- **Python:** lenguaje de programación.
+- **Pandas:** manipulación y análisis de datos.
+- **Matplotlib:** creación de gráficos.
+- **Google Colab:** entorno de trabajo.
+- **GitHub:** almacenamiento y seguimiento del proyecto.
+
+## 5. Resultados principales
+
+### Medidas de tendencia central
+
+| Medida | Erupciones | Tiempo de espera |
+|---|---:|---:|
+| Media | 3,49 min | 70,90 min |
+| Mediana | 4 min | 76 min |
+| Moda | 1,867 y 4,5 min | 78 min |
+
+### Medidas de dispersión
+
+| Medida | Erupciones | Tiempo de espera |
+|---|---:|---:|
+| Desviación típica | 1,14 | 13,59 |
+| Varianza | 1,30 | 184,82 |
+| Rango | 3,50 | 53 |
+
+### Valores atípicos
+
+Mediante el método del rango intercuartílico (IQR), no se han detectado valores atípicos en ninguna de las dos variables.
+
+## 6. Conclusiones
+
+El análisis muestra que un único tiempo habitual no representa adecuadamente todos los tiempos de espera.
+
+Los histogramas permiten observar dos concentraciones principales: una alrededor de 50-60 minutos y otra alrededor de 75-85 minutos.
+
+Por tanto, comunicar únicamente la media de 70,90 minutos podría ocultar información importante. Resulta más útil tener en cuenta los dos patrones de espera para ofrecer información más representativa a los visitantes.
+
+Como limitación, los datos son históricos y no garantizan que los tiempos de espera futuros se comporten de la misma manera.
+
+## 7. Estructura del proyecto
+
+```text
+03_faithful_turismo/
+│
+├── datos/
+│   └── datos.csv
+│
+├── README.md
+│
+└── [Cuaderno de análisis]
+```
+
+## 8. Autor
+
+Proyecto realizado como ejercicio individual de análisis exploratorio de datos (EDA).
